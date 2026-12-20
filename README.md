@@ -1,0 +1,1 @@
+It is a teaching aid that I created to help my classmates. It is designed for students with a weak foundation, covering questions I could not answer when I encountered them, as well as basic questions. It includes simple questions that help students build a solid foundation and gradually improve their skills
